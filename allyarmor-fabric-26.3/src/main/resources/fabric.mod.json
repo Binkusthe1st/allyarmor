@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "allyarmor",
+  "version": "1.0.0",
+  "name": "Ally Armor",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.allyarmor.AllyArmor"] },
+  "mixins": ["allyarmor.mixins.json"],
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "~26.3", "fabric-api": "*" }
+}
